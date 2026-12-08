@@ -1,8 +1,8 @@
 ---
 layout: project
-title: Aerospace
-description: Aircraft pitch dynamics 
-technologies: [Collaboration, Root Cause Analysis]
+title: Aircraft pitch dynamics
+description: Aircraft pitch dynamics with closed-loop control
+technologies: [System Dynamics, Aeronautics]
 image: /assets/images/Brazed plate heat exchanger cut away.jpg
 ---
 
@@ -207,14 +207,6 @@ phi0_deg = rad2deg(phi0)
 [1] 	“Aircraft-uiuc/Cessna172/aircraft.dat · version/2016.1.1 · FlightGear Flight Simulator /fgdata · GitLab,” GitLab. Accessed: Dec. 06, 2026. [Online]. Available: https://gitlab.com/flightgear/fgdata/blob/version/2016.1.1/Aircraft-uiuc/Cessna172/aircraft.dat
 
 [2] 	M. Cel, “Cessna 172 Flight Simulation Data,” 2019, doi: 10.13140/RG.2.2.27040.51205.
-
-
-
-
-
-
-
-
 
 
 </body>
