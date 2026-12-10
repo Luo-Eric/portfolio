@@ -18,6 +18,7 @@ image: /assets/images/wrench/analogTorqueWrench.jpg
     <ul style="list-style-type:disc;">
       <li><a href="#intro"> Introduction </a><br /></li>
       <li><a href="#base"> Baseline </a><br /></li>
+      <li><a href="#design"> Design Process </a><br /></li>
       <li><a href="#new"> Updated Design </a><br /></li>
       <li><a href="#ref"> Reflection </a><br /></li>
 
@@ -28,12 +29,59 @@ image: /assets/images/wrench/analogTorqueWrench.jpg
 
   <h3 id="intro"> Introduction </h3>
   This assignment pulled together several topics such as materials selection, fracture, fatigue,
-stress analysis, mechanical design,  and finite element analysis. 
+  stress analysis, mechanical design, and finite element analysis.
+
   <h3 id="base"> Baseline Design </h3>
-  
+  <h4> Hand Calculation Results</h4>
+  P = 37.5000
+  deflection = 0.4214 in
+  s = -3.5556e+04 psi
+  xStrength = -10.4062
+  xCrack = 1.1806
+  xFatigue = -4.2188
+
+  <h4> FEM Calculation Results</h4>
+  <img src="/portfolio/assets/images/wrench/baseWrenchDeformation.png" width="100%" /> <br>
+  Deformation of Base Wrench under 600 in-lbf test load.
+  Max deformation of 0.5748 in.
+
+  <img src="/portfolio/assets/images/wrench/baseWrenchStress.png" width="100%" /> <br>
+  Stress of Base Wrench under 600 in-lbf test load \\
+  Max stress of 34.5 ksi, omitting stress concentration effects.
+
+  <h4> Analysis </h4>
+  The max demformation from the FEM Analysis was somewhat greater than what the hand calculations predicted, as the hand
+  calculations did not take the deformation of the drive into account. Though this was a relatively short length of
+  material and so experienced only a small amount of angular deformation from the torque, this deformation adds up over
+  the length of the wrench handle.
+
+  The maximum stress results from the FEM analysis corroborated the hand calculations. Some inaccuracy came from the
+  effect of the unmitigated stress concentration in the tested model.
+
+  <h3 id="design"> Design Process </h3>
+  <h4 id="design"> Material Selection </h4>
+  The base design used M42 steel. 
+  To select a 
+
 
   <h3 id="new"> Updated Design </h3>
+  <h4> Hand Calculation Results</h4>
+  P = 33.3333
+  deflection = 1.0942 in
+  s = 5.0000e+04 psi
+
+  xStrength = -7.4000
+  xCrack = 2.0150
+  xFatigue = -3.1600
+
+  <h4> FEM Calculation Results</h4>
+  <img src="/portfolio/assets/images/wrench/Torque Wrench Result.png" width="100%" /> <br>
+  Deformation of Updated Wrench under 600 in-lbf test load
+
+  <img src="/portfolio/assets/images/wrench/newWrenchStress.png" width="100%" /> <br>
+  Stress of Updated Wrench under 600 in-lbf test load
+
   <h3 id="ref"> Reflection </h3>
- 
+
 
 </body>
