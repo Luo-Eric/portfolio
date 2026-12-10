@@ -1,0 +1,39 @@
+---
+layout: project
+title: Torque Wrench Iternative Design
+description: Accounting for a variety of failure modes
+technologies: [Stress, Fatigue, Fracture, Ansys]
+image: /assets/images/wrench/analogTorqueWrench.jpg
+---
+
+<head>
+  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.0/es5/tex-mml-chtml.js">
+  </script>
+</head>
+
+
+<body>
+  <h3> Table of Contents </h3>
+  <nav>
+    <ul style="list-style-type:disc;">
+      <li><a href="#intro"> Introduction </a><br /></li>
+      <li><a href="#base"> Baseline </a><br /></li>
+      <li><a href="#new"> Updated Design </a><br /></li>
+      <li><a href="#ref"> Reflection </a><br /></li>
+
+    </ul>
+  </nav>
+  <br>
+  <hr>
+
+  <h3 id="intro"> Introduction </h3>
+  This assignment pulled together several topics such as materials selection, fracture, fatigue,
+stress analysis, mechanical design,  and finite element analysis. 
+  <h3 id="base"> Baseline Design </h3>
+  
+
+  <h3 id="new"> Updated Design </h3>
+  <h3 id="ref"> Reflection </h3>
+ 
+
+</body>
