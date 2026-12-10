@@ -18,6 +18,7 @@ image: /assets/images/wrench/analogTorqueWrench.jpg
     <ul style="list-style-type:disc;">
       <li><a href="#intro"> Introduction </a><br /></li>
       <li><a href="#base"> Baseline </a><br /></li>
+      <li><a href="#mat"> Material Selection </a><br /></li>
       <li><a href="#design"> Design Process </a><br /></li>
       <li><a href="#new"> Updated Design </a><br /></li>
       <li><a href="#ref"> Reflection </a><br /></li>
@@ -33,53 +34,62 @@ image: /assets/images/wrench/analogTorqueWrench.jpg
 
   <h3 id="base"> Baseline Design </h3>
   <h4> Hand Calculation Results</h4>
-  P = 37.5000
-  deflection = 0.4214 in
-  s = -3.5556e+04 psi
-  xStrength = -10.4062
-  xCrack = 1.1806
-  xFatigue = -4.2188
+  P = 37.5000 <br>
+  deflection = 0.4214 in <br>
+  s = -3.5556e+04 psi <br>
+  <br>
+  xStrength = -10.4062 <br>
+  xCrack = 1.1806 <br>
+  xFatigue = -4.2188 <br>
 
   <h4> FEM Calculation Results</h4>
   <img src="/portfolio/assets/images/wrench/baseWrenchDeformation.png" width="100%" /> <br>
-  Deformation of Base Wrench under 600 in-lbf test load.
-  Max deformation of 0.5748 in.
+  Deformation of Base Wrench under 600 in-lbf test load. <br>
+  Max deformation of 0.5748 in. <br><br>
 
   <img src="/portfolio/assets/images/wrench/baseWrenchStress.png" width="100%" /> <br>
-  Stress of Base Wrench under 600 in-lbf test load \\
-  Max stress of 34.5 ksi, omitting stress concentration effects.
+  Stress of Base Wrench under 600 in-lbf test load <br>
+  Max stress of 34.5 ksi, omitting stress concentration effects. <br><br>
 
   <h4> Analysis </h4>
   The max demformation from the FEM Analysis was somewhat greater than what the hand calculations predicted, as the hand
   calculations did not take the deformation of the drive into account. Though this was a relatively short length of
   material and so experienced only a small amount of angular deformation from the torque, this deformation adds up over
-  the length of the wrench handle.
-
+  the length of the wrench handle. <br>
+  <br>
   The maximum stress results from the FEM analysis corroborated the hand calculations. Some inaccuracy came from the
-  effect of the unmitigated stress concentration in the tested model.
+  effect of the unmitigated stress concentration in the tested model.<br>
+
+  <h3 id="mat"> Material Selection </h3>
+  The base design used M42 steel. <br>
+  To search for a better material, I began by deriving a material index which optimized for a large deflection, while
+  being contrained by yield strength.This resulted in a material index of \(\frac{\sigma_f}{E}\). <br>
+  Additional considerations were cost, corrosion resistance, machinability, and recyclability. <br>
+  M42 steel rated very highly on the material index, but was somewhat expensive. Thus, I chose to use M10 steel, which
+  performed similarly well while being 40% cheaper. <br>
 
   <h3 id="design"> Design Process </h3>
-  <h4 id="design"> Material Selection </h4>
-  The base design used M42 steel. 
-  To select a 
-
+  In order to acheive a greater deformation and minimize bending stress, I focused on making the wrench thinner.<br>
+  <br>
+  I also increased the length of the handle, which further increased the deformation per unit load.
 
   <h3 id="new"> Updated Design </h3>
   <h4> Hand Calculation Results</h4>
-  P = 33.3333
-  deflection = 1.0942 in
-  s = 5.0000e+04 psi
-
-  xStrength = -7.4000
-  xCrack = 2.0150
-  xFatigue = -3.1600
+  P = 33.3333 <br>
+  deflection = 1.0942 in <br>
+  s = 5.0000e+04 psi <br>
+  <br>
+  xStrength = -7.4000 <br>
+  xCrack = 2.0150 <br>
+  xFatigue = -3.1600 <br>
 
   <h4> FEM Calculation Results</h4>
   <img src="/portfolio/assets/images/wrench/Torque Wrench Result.png" width="100%" /> <br>
-  Deformation of Updated Wrench under 600 in-lbf test load
-
+  Deformation of Updated Wrench under 600 in-lbf test load. <br>
+  Max deformation of 1.2473 in. <br> <br>
   <img src="/portfolio/assets/images/wrench/newWrenchStress.png" width="100%" /> <br>
-  Stress of Updated Wrench under 600 in-lbf test load
+  Stress of Updated Wrench under 600 in-lbf test load. <br>
+  Max Stress of 48.8 ksi. <br> <br>
 
   <h3 id="ref"> Reflection </h3>
 
