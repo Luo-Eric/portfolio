@@ -3,7 +3,7 @@ layout: project
 title: Aircraft pitch dynamics
 description: Aircraft pitch dynamics with closed-loop control
 technologies: [System Dynamics, Aeronautics]
-image: /assets/images/Brazed plate heat exchanger cut away.jpg
+image: /assets/images/pitch/cessna.png
 ---
 
 <head>
@@ -13,6 +13,6 @@ image: /assets/images/Brazed plate heat exchanger cut away.jpg
 
 
 <body>
-<br>
+<br><br><br><br><br><br>
 <embed style = "height = 100vh; width = 100%;" src = "/portfolio/assets/images/pitch/Final Group Work Report.pdf"/>
 </body>
